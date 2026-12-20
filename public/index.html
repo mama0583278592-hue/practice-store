@@ -100,7 +100,7 @@ const st={brand:"",q:"",sort:"",shown:40};
 const $=id=>document.getElementById(id);
 
 function card(p){
-  return `<article class="card"><div class="img" style="background:${p.c[1]}"> <div class="demo-photo" role="img" aria-label="${p.name} — תמונת המחשה" style="background-position:${p.type==="boot"?"0% 100%":p.type==="loafer"?"100% 0%":p.name.includes("Runner")?"0% 0%":"100% 100%"}"></div></div>
+  return `<article class="card"><div class="img" style="background:${p.c[1]}"> ${shoe(p)}</div>
   <div class="body"><span class="b">${p.brand}</span><span class="n">${p.name}</span>
   <div class="row"><span class="p">₪${p.price}</span><a class="buy" href="${PAY}" target="_blank" rel="noopener">קנה עכשיו</a></div></div></article>`;
 }
